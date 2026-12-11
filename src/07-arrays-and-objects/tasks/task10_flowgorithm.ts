@@ -1,4 +1,4 @@
-const matrix: number[][] =  [[95, 92, 98]];
+const matrix: number[][] =  [[95, 92, 95]];
 
 for (let i: number = 0; i < matrix.length; i++) {
     let total: number = 0;
@@ -8,3 +8,4 @@ for (let i: number = 0; i < matrix.length; i++) {
     const average: number = total / matrix[i].length;
     console.log(`Student ${i + 1} : ${matrix[i].join(", ")} -> Total: ${total}, Average: ${average.toFixed(2)}`);
 }
+
